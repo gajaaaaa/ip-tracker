@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+  // This fetches from the SAME server (localhost:3000), so no CORS issues
+  fetch('/log', {
+    method: 'POST'
+  }).catch(err => console.error('Failed to log:', err));
+</script>
+</body>
+</html>
